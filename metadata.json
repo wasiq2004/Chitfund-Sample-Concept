@@ -1,0 +1,5 @@
+{
+  "name": "ChitAdmin CRM",
+  "description": "A modern Admin CRM for managing chit plans, user enrollments, and WhatsApp reminder campaigns with real-time performance analytics.",
+  "requestFramePermissions": []
+}
